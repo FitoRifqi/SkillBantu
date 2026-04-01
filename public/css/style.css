@@ -1,0 +1,84 @@
+/* Additional custom styles */
+.hover\:shadow-xl:hover {
+    box-shadow:
+        0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 10px 10px -5px rgba(0, 0, 0, 0.02);
+}
+
+.transition {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgb(102, 248, 187);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #45d6f3;
+}
+/* Custom Color Palette - SkillBantu */
+:root {
+    --skillbantu-dark: #84b179;
+    --skillbantu-medium: #a2cb8b;
+    --skillbantu-light: #c7eabb;
+    --skillbantu-soft: #e8f5bd;
+}
+
+/* Custom Background Classes */
+.bg-skillbantu-dark {
+    background-color: var(--skillbantu-dark);
+}
+.bg-skillbantu-medium {
+    background-color: var(--skillbantu-medium);
+}
+.bg-skillbantu-light {
+    background-color: var(--skillbantu-light);
+}
+.bg-skillbantu-soft {
+    background-color: var(--skillbantu-soft);
+}
+
+/* Custom Text Classes */
+.text-skillbantu-dark {
+    color: var(--skillbantu-dark);
+}
+.text-skillbantu-medium {
+    color: var(--skillbantu-medium);
+}
+
+/* Custom Gradient */
+.bg-gradient-skillbantu {
+    background: linear-gradient(
+        135deg,
+        var(--skillbantu-dark) 0%,
+        var(--skillbantu-medium) 100%
+    );
+}
+
+/* Custom Hover & Focus */
+.hover-bg-skillbantu-dark:hover {
+    background-color: var(--skillbantu-dark);
+}
+.hover-text-skillbantu-dark:hover {
+    color: var(--skillbantu-dark);
+}
+.focus\:ring-skillbantu-dark:focus {
+    --tw-ring-color: var(--skillbantu-dark);
+}
