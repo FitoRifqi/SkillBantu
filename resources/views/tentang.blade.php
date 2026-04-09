@@ -64,7 +64,7 @@
         </div>
         <div class="mt-8">
             <p class="font-semibold text-gray-800">Tim SkillBantu</p>
-            <p class="text-gray-500">Sejak 2026</p>
+            <p class="text-gray-500">Sejak 2024</p>
         </div>
     </div>
 </section>
@@ -95,7 +95,7 @@
                 <div class="w-32 h-32 bg-skillbantu-light rounded-full mx-auto mb-4 flex items-center justify-center">
                     <i class="fas fa-user-circle text-6xl text-skillbantu-dark"></i>
                 </div>
-                <h4 class="font-semibold">Pius Hari Purba</h4>
+                <h4 class="font-semibold">Pius Hari</h4>
                 <p class="text-gray-500 text-sm">Founder 3</p>
             </div>
             <div class="text-center">

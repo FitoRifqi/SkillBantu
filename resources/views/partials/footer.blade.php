@@ -1,5 +1,5 @@
 <footer class="bg-gray-900 text-white mt-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
                 <h3 class="text-2xl font-bold mb-4">
@@ -41,7 +41,7 @@
                 <ul class="space-y-2 text-gray-400">
                     <li><i class="fas fa-envelope mr-2"></i> info@skillbantu.com</li>
                     <li><i class="fas fa-phone mr-2"></i> +62 812 3074 3612</li>
-                    <li><i class="fas fa-map-marker-alt mr-2"></i> Surabaya, Indonesia</li>
+                    <li><i class="fas fa-map-marker-alt mr-2"></i> Lamongan, Indonesia</li>
                 </ul>
             </div>
         </div>

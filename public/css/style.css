@@ -34,11 +34,16 @@ html {
     background: #45d6f3;
 }
 /* Custom Color Palette - SkillBantu */
+/* Custom Color Palette - SkillBantu */
 :root {
     --skillbantu-dark: #84b179;
     --skillbantu-medium: #a2cb8b;
     --skillbantu-light: #c7eabb;
     --skillbantu-soft: #e8f5bd;
+    --skillbantu-dark-rgb: 132, 177, 121;
+    --skillbantu-medium-rgb: 162, 203, 139;
+    --skillbantu-light-rgb: 199, 234, 187;
+    --skillbantu-soft-rgb: 232, 245, 189;
 }
 
 /* Custom Background Classes */
@@ -72,13 +77,10 @@ html {
     );
 }
 
-/* Custom Hover & Focus */
+/* Custom Hover Effects */
 .hover-bg-skillbantu-dark:hover {
     background-color: var(--skillbantu-dark);
 }
 .hover-text-skillbantu-dark:hover {
     color: var(--skillbantu-dark);
-}
-.focus\:ring-skillbantu-dark:focus {
-    --tw-ring-color: var(--skillbantu-dark);
 }

@@ -28,8 +28,8 @@
                         </div>
                         <div>
                             <h3 class="font-semibold text-lg">Alamat</h3>
-                            <p class="text-gray-600">Kos AS 19, Beringin Indah, Tumenggungan, Kec. Lamongan
-                                62211</p>
+                            <p class="text-gray-600">Kos As 19, Tumenggungan, Lamongan, Jawa Timur
+                                12345</p>
                         </div>
                     </div>
                     <div class="flex items-start gap-4">
@@ -39,7 +39,8 @@
                         </div>
                         <div>
                             <h3 class="font-semibold text-lg">Telepon</h3>
-                            <p class="text-gray-600">+62 812 3074 3612</p>
+                            <p class="text-gray-600">+62 812 3456 7890</p>
+                            <p class="text-gray-600">+62 21 1234 5678</p>
                         </div>
                     </div>
                     <div class="flex items-start gap-4">

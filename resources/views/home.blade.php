@@ -42,19 +42,19 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-                <div class="text-3xl md:text-4xl font-bold text-skillbantu-dark">100+</div>
+                <div class="text-3xl md:text-4xl font-bold text-skillbantu-dark">10K+</div>
                 <div class="text-gray-600 mt-2">Volunteer Aktif</div>
             </div>
             <div>
-                <div class="text-3xl md:text-4xl font-bold text-skillbantu-dark">20+</div>
+                <div class="text-3xl md:text-4xl font-bold text-skillbantu-dark">500+</div>
                 <div class="text-gray-600 mt-2">Proyek Selesai</div>
             </div>
             <div>
-                <div class="text-3xl md:text-4xl font-bold text-skillbantu-dark">Rp 1Jt+</div>
+                <div class="text-3xl md:text-4xl font-bold text-skillbantu-dark">Rp 2M+</div>
                 <div class="text-gray-600 mt-2">Penghasilan Tersalurkan</div>
             </div>
             <div>
-                <div class="text-3xl md:text-4xl font-bold text-skillbantu-dark">10+</div>
+                <div class="text-3xl md:text-4xl font-bold text-skillbantu-dark">50+</div>
                 <div class="text-gray-600 mt-2">Mitra Kerja Sama</div>
             </div>
         </div>
